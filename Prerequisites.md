@@ -1,4 +1,3 @@
-# Prerequisites
 
 Before running the installation scripts, ensure your system meets the following requirements:
 
